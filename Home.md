@@ -1,18 +1,13 @@
 # TermOTP 🔐
 
-TermOTP é uma ferramenta de linha de comando (**CLI**) para **gerenciar e gerar códigos TOTP** (Time-based One-Time Password) de forma **segura e offline**.  
-Com **criptografia AES-256** e armazenamento local seguro, você pode centralizar tokens de autenticação de múltiplos serviços diretamente no terminal.
-
-🔹 Seguro e offline, sem dependências externas  
-🔹 Fácil de usar e integrado ao terminal  
-🔹 Suporta múltiplas contas TOTP  
+TermOTP é uma ferramenta CLI para gerenciar e gerar códigos TOTP de forma segura e sem dependências externas.  
+Os dados são armazenados localmente com **criptografia AES-256**, garantindo total controle e privacidade.
 
 ## 📖 Documentação
 
 ### 📌 **Guia do Usuário**
 🔹 [Instalação](Installation.md)  
-🔹 [Como Usar](Usage.md)  
-🔹 [Lista de Comandos](Commands.md)  
+🔹 [Uso e Comandos](Usage.md)  
 
 ### 🔐 **Segurança**
 🔹 [Criptografia e Armazenamento](Security.md)  
