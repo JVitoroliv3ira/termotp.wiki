@@ -54,6 +54,17 @@ Exemplo:
 totp account delete -n github
 ```
 
+#### ➤ Renomear uma conta
+```sh
+totp account rename -o <nome_atual> -n <novo_nome>
+```
+**Observação**: A **senha mestra** será solicitada antes da remoção da conta.
+
+Exemplo:
+```sh
+totp account rename -o gitlab -n github
+```
+
 ---
 
 ### 📌 Geração e Cópia de Códigos (`code`)
